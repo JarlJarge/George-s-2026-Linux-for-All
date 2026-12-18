@@ -4,7 +4,11 @@
 
 **Read it as a web page:** https://georgelabsclaw.github.io/George-s-2026-Linux-for-All/
 
-This is for anyone ready to take the plunge. Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.
+This is for anyone tired of bullshit costing you money, time and grief. There is a better way. It's my way. Don't be a fool, because I have no more than a scrap of a shred of pity and no tear shed. Now listen up.
+
+Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.
+
+This is all you need to get started, whether you're a home user, a power user, a small business, or one of those cats or dogs that has evolved to hear memory module frequency fluctuations and knows your system is suboptimal.
 
 I wrote the Linux guide I wish someone had handed me when I started. You copy a command, paste it and watch it work, and then I tell you why it worked.
 
