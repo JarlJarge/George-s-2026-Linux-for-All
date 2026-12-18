@@ -61,8 +61,8 @@ def panel(panel_id, label, title, body_html, is_open=False):
 def main():
     intro_md, sections = split_readme((ROOT / "README.md").read_text(encoding="utf-8"))
 
-    nav = ['<li><a href="#start" data-target="start"><span class="num">&bull;</span>Start here</a></li>']
-    panels = [panel("start", "Start", "Start here", to_html(intro_md), is_open=True)]
+    nav = ['<li><a href="#start" data-target="start"><span class="num"></span>Start here</a></li>']
+    panels = [panel("start", "", "Start here", to_html(intro_md), is_open=True)]
     for number, title, body in sections:
         pid = f"s{number}"
         nav.append(
