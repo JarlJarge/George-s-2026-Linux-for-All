@@ -2,6 +2,8 @@
 
 # George's 2026 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI
 
+**Read it as a web page:** https://georgelabsclaw.github.io/George-s-2026-Linux-for-All/
+
 This is for anyone ready to take the plunge. Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.
 
 I wrote the Linux guide I wish someone had handed me when I started. You copy a command, paste it and watch it work, and then I tell you why it worked.
