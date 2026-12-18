@@ -12,11 +12,14 @@ It covers a daily desktop, a small server, and running a small business on free 
 
 You don't have to read it in order and you don't need to know how to code. Jump to whatever solves today's problem. Back up first and there's nothing in here you can't undo.
 
-I care about two things here.
+### Why should I read your stupid fucking guide anyways?
 
-The first is e-waste. Most computers get thrown out because the software stopped being supported and not because the hardware stopped working, and Linux will keep a ten year old laptop patched and useful.
+Because I care about four things, and every section in here serves at least one of them.
 
-The second is showing people what's already free. Nearly everything a small business pays for per seat has a free open-source version, and once you add AI one person can set up what used to take a department.
+- **Personal liberty.** Your computer should do what you tell it and nothing else. No account you're forced to make, no data sent home, no updates that install when someone else decides, and code you're allowed to read. The privacy, permissions, Pi-hole and remote access sections are all about that.
+- **Maximum utility.** Get everything out of what you already have. Nearly everything a small business pays for per seat has a free open-source version, and once you add AI one person can set up what used to take a department.
+- **Ending toxic throwaway culture.** Most computers get thrown out because the software stopped being supported and not because the hardware stopped working. Linux will keep a ten year old laptop patched and useful, a used ThinkPad beats most new machines for the money, and a multimeter fixes more than a credit card does.
+- **"Misc."** The stuff that's just fun. Omarchy, mesh radios, a pocket computer you program yourself. You don't need a reason.
 
 When I say AI I mean coding assistants plus both kinds of model. Free local ones that run on the machine you already own, and a frontier one (I use Claude) as air support for the hard jobs. Section 7 covers all of it.
 
