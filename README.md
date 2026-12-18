@@ -1,6 +1,6 @@
-![George's 2026 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI](assets/banner.svg)
+![George's 2027 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI](assets/banner.svg)
 
-# George's 2026 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI
+# George's 2027 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI
 
 **Read it as a web page:** https://georgelabsclaw.github.io/George-s-2026-Linux-for-All/
 

@@ -4,10 +4,10 @@
 <path d="M1,38 L1,9 Q1,1 9,1 L1191,1 Q1199,1 1199,9 L1199,38 z" fill="#2c3035"/>
 <text x="22" y="25" font-size="14" fill="#a39f97" text-anchor="start" font-weight="normal">you@linux: ~</text>
 <text x="60" y="104" font-size="22" fill="#a39f97" text-anchor="start" font-weight="normal">$</text>
-<text x="86" y="104" font-size="22" fill="#a39f97" text-anchor="start" font-weight="normal">./linux-for-all --year 2026</text>
+<text x="86" y="104" font-size="22" fill="#a39f97" text-anchor="start" font-weight="normal">./linux-for-all --year 2027</text>
 <text x="58" y="206" font-size="84" font-weight="bold" fill="#e8e4db">Linux for All</text>
 <rect x="742" y="146" width="36" height="66" fill="#e2534a"/>
-<text x="62" y="262" font-size="28" fill="#e8e4db" text-anchor="start" font-weight="normal">George&#x27;s 2026 guide</text>
+<text x="62" y="262" font-size="28" fill="#e8e4db" text-anchor="start" font-weight="normal">George&#x27;s 2027 guide</text>
 <text x="62" y="312" font-size="21" fill="#a39f97" text-anchor="start" font-weight="normal">An essential, no-nonsense guide to Linux, privacy, security,</text>
 <text x="62" y="342" font-size="21" fill="#a39f97" text-anchor="start" font-weight="normal">and a single dash of AI.</text>
 </svg>
