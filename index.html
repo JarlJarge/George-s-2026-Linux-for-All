@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Nothing on this page loads from another site. No trackers, cookies or analytics. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI">
 <title>Jarl Jarge&#x27;s TurboLinux for All</title>
@@ -20,12 +20,13 @@
 
 <aside id="sidebar" aria-label="Sections">
   <div class="brand">
-    <p class="brand-name">TurboLinux for All</p>
-    <p class="brand-by">Jarl Jarge's 2027 guide</p>
+    <p class="brand-kicker">Jarl Jarge's 2027</p>
+    <p class="brand-name">TurboLinux <span>for</span> All</p>
+    <p class="brand-tag">An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI</p>
   </div>
   <nav>
     <ol>
-<li><a href="#start" data-target="start"><span class="num"></span>Start here</a></li>
+<li><a href="#start" data-target="start"><span class="num">&bull;</span>Start here</a></li>
 <li><a href="#s1" data-target="s1"><span class="num">1</span>Windows, macOS and Linux compared</a></li>
 <li><a href="#s2" data-target="s2"><span class="num">2</span>From bare metal to you: the kernel, root, user space and permissions</a></li>
 <li><a href="#s3" data-target="s3"><span class="num">3</span>Read what you paste: how commands are written</a></li>
@@ -52,10 +53,10 @@
 </aside>
 
 <main id="content">
-  <img class="banner" src="assets/banner.svg" alt="Jarl Jarge&#x27;s TurboLinux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI" width="1200" height="390">
+  <img class="banner" src="assets/banner.svg" alt="Jarl Jarge&#x27;s TurboLinux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI" width="1200" height="416">
   <p class="hint">Pick a section from the menu. It opens here and the one you were reading folds away.</p>
 <details class="panel" id="start" open>
-<summary><span class="num"></span><span class="ttl">Start here</span></summary>
+<summary><span class="num">Start</span><span class="ttl">Start here</span></summary>
 <div class="body">
 <p>This is for anyone tired of nonsense costing you money, time and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.</p>
 <p>Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.</p>
@@ -1003,7 +1004,42 @@ mat2 report.pdf             <span class="cm"># writes report.cleaned.pdf</span>
 </tbody>
 </table></div>
 <p>The number with a B is billions of parameters, which is roughly the size of the model's brain. Bigger is smarter and needs more memory. Model names go stale within months, so check the Ollama library for what's current before you download.</p>
-<h3 id="s7-free-local-ai-in-three-commands">Free local AI in three commands</h3>
+<h3 id="s7-three-ways-to-run-a-local-model">Three ways to run a local model</h3>
+<p>You need a program to load the model and talk to it. These are the three worth knowing, and they all use the same model files.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>What it is</th>
+<th>Pick it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LM Studio</td>
+<td>A desktop app with a built-in model browser and a chat window. You search for a model, click download and start typing</td>
+<td>You want it working in a few clicks and you like seeing your options</td>
+</tr>
+<tr>
+<td>Ollama</td>
+<td>An open-source command line tool that downloads and runs models and stays out of the way</td>
+<td>You're comfortable in a terminal, or you want other programs like a coding assistant to use the model</td>
+</tr>
+<tr>
+<td>llama.cpp</td>
+<td>The open-source engine that does the real work underneath the other two</td>
+<td>You want full control, the newest features first, or to squeeze the most out of odd hardware</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a good time every time, LM Studio is my go-to. It tells you up front which models will fit your machine, which saves a lot of guessing.</p>
+<p>One thing to know since this is a free software guide. LM Studio costs nothing to use, at home or at work, but the app itself isn't open source. The engine inside it is llama.cpp, which is. If everything on your machine has to be open source, use Ollama or llama.cpp.</p>
+<p>On Linux, LM Studio comes as a single file called an AppImage. Download it from <a href="https://lmstudio.ai" rel="noopener noreferrer">lmstudio.ai</a>, then make it runnable and start it.</p>
+<pre><code class="language-bash">cd ~/Downloads
+chmod +x LM-Studio-*.AppImage
+./LM-Studio-*.AppImage
+</code></pre>
+<h3 id="s7-ollama-in-three-commands">Ollama in three commands</h3>
 <p>Ollama is an open-source program that downloads and runs models. Same habit as the rest of this guide, download the installer and skim it before you run it.</p>
 <pre><code class="language-bash">curl -fsSL https://ollama.com/install.sh -o ollama-install.sh
 less ollama-install.sh

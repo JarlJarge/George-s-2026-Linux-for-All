@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Nothing on this page loads from another site. No trackers, cookies or analytics. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="{{TAGLINE}}">
 <title>{{TITLE}}</title>
@@ -20,8 +20,9 @@
 
 <aside id="sidebar" aria-label="Sections">
   <div class="brand">
-    <p class="brand-name">TurboLinux for All</p>
-    <p class="brand-by">Jarl Jarge's 2027 guide</p>
+    <p class="brand-kicker">Jarl Jarge's 2027</p>
+    <p class="brand-name">TurboLinux <span>for</span> All</p>
+    <p class="brand-tag">{{TAGLINE}}</p>
   </div>
   <nav>
     <ol>
@@ -35,7 +36,7 @@
 </aside>
 
 <main id="content">
-  <img class="banner" src="assets/banner.svg" alt="{{TITLE}}: {{TAGLINE}}" width="1200" height="390">
+  <img class="banner" src="assets/banner.svg" alt="{{TITLE}}: {{TAGLINE}}" width="1200" height="416">
   <p class="hint">Pick a section from the menu. It opens here and the one you were reading folds away.</p>
 {{PANELS}}
   <footer>

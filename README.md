@@ -711,7 +711,29 @@ Memory is what matters. A model has to fit in RAM, or in the graphics card's mem
 
 The number with a B is billions of parameters, which is roughly the size of the model's brain. Bigger is smarter and needs more memory. Model names go stale within months, so check the Ollama library for what's current before you download.
 
-### Free local AI in three commands
+### Three ways to run a local model
+
+You need a program to load the model and talk to it. These are the three worth knowing, and they all use the same model files.
+
+| Program | What it is | Pick it when |
+| --- | --- | --- |
+| LM Studio | A desktop app with a built-in model browser and a chat window. You search for a model, click download and start typing | You want it working in a few clicks and you like seeing your options |
+| Ollama | An open-source command line tool that downloads and runs models and stays out of the way | You're comfortable in a terminal, or you want other programs like a coding assistant to use the model |
+| llama.cpp | The open-source engine that does the real work underneath the other two | You want full control, the newest features first, or to squeeze the most out of odd hardware |
+
+For a good time every time, LM Studio is my go-to. It tells you up front which models will fit your machine, which saves a lot of guessing.
+
+One thing to know since this is a free software guide. LM Studio costs nothing to use, at home or at work, but the app itself isn't open source. The engine inside it is llama.cpp, which is. If everything on your machine has to be open source, use Ollama or llama.cpp.
+
+On Linux, LM Studio comes as a single file called an AppImage. Download it from [lmstudio.ai](https://lmstudio.ai), then make it runnable and start it.
+
+```bash
+cd ~/Downloads
+chmod +x LM-Studio-*.AppImage
+./LM-Studio-*.AppImage
+```
+
+### Ollama in three commands
 
 Ollama is an open-source program that downloads and runs models. Same habit as the rest of this guide, download the installer and skim it before you run it.
 
