@@ -29,7 +29,22 @@ def to_html(md_text):
     out = out.replace("<img ", '<img loading="lazy" ')
     # Markdown tables need "\\|" for a literal pipe. Show it as a plain pipe.
     out = out.replace("\\|", "|")
+    out = re.sub(r'(?s)(<pre><code class="language-bash">)(.*?)</code></pre>', dim_comments, out)
     return out
+
+
+def add_heading_ids(body_html, pid):
+    """Give each sub-heading an id so the "In this section" list can link to it."""
+    def with_id(match):
+        slug = re.sub(r"[^a-z0-9]+", "-", html.unescape(match.group(1)).lower()).strip("-")
+        return f'<h3 id="{pid}-{slug}">{match.group(1)}</h3>'
+    return re.sub(r"<h3>(.*?)</h3>", with_id, body_html)
+
+
+def dim_comments(match):
+    """Wrap the "# note" part of each line in a command block so it can be coloured."""
+    code = re.sub(r"(?m)(^|\s{2,})(# .*)$", r'\1<span class="cm">\2</span>', match.group(2))
+    return match.group(1) + code + "</code></pre>"
 
 
 def split_readme(text):
@@ -69,7 +84,7 @@ def main():
             f'<li><a href="#{pid}" data-target="{pid}">'
             f'<span class="num">{number}</span>{html.escape(title)}</a></li>'
         )
-        panels.append(panel(pid, number, title, to_html(body)))
+        panels.append(panel(pid, number, title, add_heading_ids(to_html(body), pid)))
 
     page = (ROOT / "template.html").read_text(encoding="utf-8")
     page = (

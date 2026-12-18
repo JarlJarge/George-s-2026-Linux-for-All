@@ -22,18 +22,37 @@
     menuBtn.setAttribute("aria-expanded", "false");
   }
 
-  // Open one section and fold the rest away.
+  var outline = document.getElementById("outline");
+
+  // List the open section's sub-headings (shown on wide screens only).
+  function fillOutline(panel) {
+    var list = outline.querySelector("ol");
+    list.textContent = "";
+    Array.prototype.forEach.call(panel.querySelectorAll("h3[id]"), function (h) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = "#" + h.id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    outline.hidden = list.children.length === 0;
+  }
+
+  // Open one section and fold the rest away. The id may be a section or a sub-heading inside one.
   function show(id, scroll) {
-    var target = document.getElementById(id);
-    if (!target || panels.indexOf(target) === -1) { return; }
+    var el = document.getElementById(id);
+    var target = el && el.closest("details.panel");
+    if (!target) { return; }
     if (!openAll) {
       panels.forEach(function (p) { p.open = (p === target); });
     } else {
       target.open = true;
     }
-    markActive(id);
+    markActive(target.id);
+    fillOutline(target);
     closeMenu();
-    if (scroll) { target.scrollIntoView({ block: "start" }); }
+    if (scroll) { el.scrollIntoView({ block: "start" }); }
   }
 
   links.forEach(function (a) {
@@ -49,6 +68,7 @@
     p.addEventListener("toggle", function () {
       if (!p.open) { return; }
       markActive(p.id);
+      fillOutline(p);
       if (!openAll) {
         panels.forEach(function (other) { if (other !== p) { other.open = false; } });
       }
