@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="you@linux: ~/turbolinux-for-all">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d8b9c"/></marker></defs>
-<rect x="1" y="1" width="1198" height="414" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="Jarl Jarge's 2027 TurboLinux for All: an essential, no-nonsense guide to Linux, privacy, security and a single dash of AI">
+<!-- window -->
+<rect x="1" y="1" width="1198" height="398" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
 <path d="M1,38 L1,15 Q1,1 15,1 L1185,1 Q1199,1 1199,15 L1199,38 z" fill="#182230"/>
 <circle cx="24" cy="20" r="6" fill="#ff5d73"/><circle cx="46" cy="20" r="6" fill="#ffb703"/><circle cx="68" cy="20" r="6" fill="#3ddc84"/>
-<text x="600.0" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">you@linux: ~/turbolinux-for-all</text>
-<text x="60" y="96" font-size="22" fill="#3ddc84" text-anchor="start" font-weight="normal">$</text>
-<text x="86" y="96" font-size="22" fill="#d7e0ea" text-anchor="start" font-weight="normal">./turbolinux-for-all --year 2027</text>
-<text x="62" y="150" font-size="34" font-weight="bold" fill="#ffb703">Jarl Jarge's 2027</text>
-<text x="60" y="232" font-size="80" font-weight="bold" fill="#d7e0ea">TURBOLINUX <tspan fill="#7d8b9c">for</tspan> <tspan fill="#3ddc84">ALL</tspan></text>
-<text x="62" y="282" font-size="23" fill="#4cc9f0" text-anchor="start" font-weight="normal">An Essential No Nonsense Guide to</text>
-<text x="62" y="316" font-size="23" fill="#4cc9f0">Linux, Privacy, Security, <tspan fill="#7d8b9c">and a single dash of</tspan> <tspan fill="#3ddc84" font-weight="bold">AI</tspan></text>
-<rect x="62" y="346" width="99.39999999999999" height="34" rx="17" fill="none" stroke="#4cc9f0" stroke-width="1.5" />
-<text x="111.69999999999999" y="369" font-size="17" fill="#4cc9f0" text-anchor="middle" font-weight="normal">desktop</text>
-<rect x="175.39999999999998" y="346" width="99.39999999999999" height="34" rx="17" fill="none" stroke="#3ddc84" stroke-width="1.5" />
-<text x="225.09999999999997" y="369" font-size="17" fill="#3ddc84" text-anchor="middle" font-weight="normal">privacy</text>
-<rect x="288.79999999999995" y="346" width="109.6" height="34" rx="17" fill="none" stroke="#ff5d73" stroke-width="1.5" />
-<text x="343.59999999999997" y="369" font-size="17" fill="#ff5d73" text-anchor="middle" font-weight="normal">security</text>
-<rect x="412.4" y="346" width="99.39999999999999" height="34" rx="17" fill="none" stroke="#b388ff" stroke-width="1.5" />
-<text x="462.09999999999997" y="369" font-size="17" fill="#b388ff" text-anchor="middle" font-weight="normal">servers</text>
-<rect x="525.8" y="346" width="109.6" height="34" rx="17" fill="none" stroke="#ffb703" stroke-width="1.5" />
-<text x="580.5999999999999" y="369" font-size="17" fill="#ffb703" text-anchor="middle" font-weight="normal">hardware</text>
-<rect x="649.4" y="346" width="221.79999999999998" height="34" rx="17" fill="none" stroke="#d7e0ea" stroke-width="1.5" />
-<text x="760.3" y="369" font-size="17" fill="#d7e0ea" text-anchor="middle" font-weight="normal">old laptops welcome</text>
-<rect x="946" y="176" width="34" height="62" fill="#3ddc84"><animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></rect>
+<text x="600" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle">you@linux: ~/turbolinux-for-all</text>
+
+<!-- the command that "prints" the title -->
+<text x="64" y="92" font-size="20"><tspan fill="#3ddc84">$</tspan><tspan fill="#7d8b9c"> ./turbolinux-for-all --year 2027</tspan></text>
+
+<!-- title block -->
+<text x="64" y="146" font-size="28" font-weight="bold" fill="#ffb703">Jarl Jarge's 2027</text>
+<text x="62" y="226" font-size="80" font-weight="bold" fill="#d7e0ea" textLength="864" lengthAdjust="spacingAndGlyphs">TURBOLINUX <tspan fill="#7d8b9c">for</tspan> <tspan fill="#3ddc84">ALL</tspan></text>
+<rect x="964" y="168" width="30" height="60" fill="#3ddc84"><animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/></rect>
+<text x="64" y="272" font-size="20" fill="#4cc9f0">An essential, no-nonsense guide to Linux, privacy, security and a single dash of AI</text>
+
+<!-- what's inside, shown the way Linux reports a good start-up -->
+<line x1="64" y1="300" x2="1136" y2="300" stroke="#2a3a50" stroke-width="2"/>
+<g font-size="18">
+  <text x="64" y="338"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Desktop</tspan></text>
+  <text x="424" y="338"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Privacy</tspan></text>
+  <text x="784" y="338"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Security</tspan></text>
+  <text x="64" y="368"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Servers</tspan></text>
+  <text x="424" y="368"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Hardware</tspan></text>
+  <text x="784" y="368"><tspan fill="#7d8b9c">[</tspan><tspan fill="#3ddc84">  OK  </tspan><tspan fill="#7d8b9c">]</tspan><tspan fill="#d7e0ea"> Old laptops welcome</tspan></text>
+</g>
 </svg>
