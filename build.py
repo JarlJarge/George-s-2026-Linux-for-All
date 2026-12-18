@@ -16,7 +16,7 @@ import markdown
 
 ROOT = Path(__file__).parent
 REPO_URL = "https://github.com/georgelabsclaw/George-s-2026-Linux-for-All"
-TITLE = "George's 2027 Linux for All"
+TITLE = "Jarl Jarge's TurboLinux for All"
 TAGLINE = "An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI"
 
 

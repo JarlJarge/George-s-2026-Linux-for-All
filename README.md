@@ -1,10 +1,10 @@
-![George's 2027 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI](assets/banner.svg)
+![Jarl Jarge's TurboLinux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI](assets/banner.svg)
 
-# George's 2027 Linux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI
+# Jarl Jarge's TurboLinux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI
 
 **Read it as a web page:** https://georgelabsclaw.github.io/George-s-2026-Linux-for-All/
 
-This is for anyone tired of bullshit costing you money, time and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.
+This is for anyone tired of nonsense costing you money, time and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.
 
 Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.
 
@@ -16,7 +16,7 @@ It covers a daily desktop, a small server, and running a small business on free 
 
 You don't have to read it in order and you don't need to know how to code. Jump to whatever solves today's problem. Back up first and there's nothing in here you can't undo.
 
-### Why should I read your stupid fucking guide anyways?
+### Why should I listen to this Bozo, you may ask yourself?
 
 Because I care about four things, and every section in here serves at least one of them.
 
